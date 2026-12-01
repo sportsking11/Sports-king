@@ -1,4 +1,6 @@
-{
+"engines": {
+  "node": "22.x"
+},{
   "name": "sports-king-demo",
   "version": "1.0.0",
   "private": true,
